@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Form Example</title>
+</head>
+<body>
+
+<h1>HTML Form Example</h1>
+<p>
+  This is an example of an <s>HTML4</s> <u>HTML5</u> form containing يحتوي various <mark>input</mark> controls:
+</p>
+
+<form>
+
+  <!-- User Information -->
+  <fieldset>
+    <legend>User Information</legend>
+
+    <label for="username">Username:</label><br>
+    <input type="text" id="username" name="username"><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email"><br><br>
+
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password"><br>
+  </fieldset>
+
+  <br>
+
+  <!-- Contact Information -->
+  <fieldset>
+    <legend>Contact Information</legend>
+
+    <label for="phone">Phone:</label><br>
+    <input type="tel" id="phone" name="phone"><br><br>
+
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="5" cols="40"></textarea><br>
+  </fieldset>
+
+  <br>
+
+  <!-- Subscription -->
+  <fieldset>
+    <legend>Subscription</legend>
+
+    <input type="checkbox" id="newsletter1" name="newsletter1">
+    <label for="newsletter1">Subscribe to newsletter</label><br>
+
+    <input type="checkbox" id="newsletter2" name="newsletter2">
+    <label for="newsletter2">Subscribe to newsletter</label><br>
+  </fieldset>
+
+  <br>
+
+  <!-- Preferred Language -->
+  <fieldset>
+    <legend>Preferred Language</legend>
+
+    <label for="language">Select your preferred language:</label>
+    <select id="language" name="language">
+      <option value="english">English</option>
+      <option value="spanish">Spanish</option>
+      <option value="french">French</option>
+      <option value="german">German</option>
+    </select>
+  </fieldset>
+
+  <br>
+
+  <!-- Feedback -->
+  <fieldset>
+    <legend>Feedback</legend>
+
+    <label for="rating">Rate our service:</label>
+    <input type="range" id="rating" name="rating" min="0" max="10" value="5">
+  </fieldset>
+
+  <br>
+
+  <input type="submit" value="Submit">
+  <input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>
